@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Pro",
+  "description": "Offline bilingual (Bengali & English) multi-shift attendance tracker, overtime & paid leave salary calculator, and native PDF payslip exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
